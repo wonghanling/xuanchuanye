@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@types/react-scroll": "^1.8.10",
+    "framer-motion": "^12.23.25",
     "next": "16.0.8",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "react-scroll": "^1.9.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
